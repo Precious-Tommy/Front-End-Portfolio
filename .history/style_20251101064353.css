@@ -1,0 +1,165 @@
+body {
+    margin: 0;
+    font-family: poppins, roboto;
+    color: #e4cda3;
+    background-color: #2A402C;
+    line-height: 1.6;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    position: fixed;
+    top: 0%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2A402C;
+    padding: 10px 20px;
+    color: #fff;
+    z-index: 1000;
+}
+
+/* NAVIGATION LINKS */
+
+.navbar .logo {
+    font-size: 40px;
+    font-weight: bold;
+    color: #aa8828;
+    text-decoration: none;
+    cursor: default;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 20px;
+    font-weight: 500;
+    padding: 10px 20px;
+    display: flex;
+  
+
+}
+
+.navbar ul li {
+     margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: #c4aa16;
+    /* A gold color for the hover effect */
+}
+
+
+
+/* Box Model */
+#HERO section {
+    padding: 60px 20px;
+    background-color: #eef1f5;
+    text-align: center;
+}
+
+
+.work-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ffd700;
+}
+
+.card-details {
+    text-align: left;
+}
+
+.card-details h3 {
+    margin: 0 0 5px 0;
+    font-size: 22px;
+    color: #333;
+}
+
+.card-details h4 {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    color: #666;
+}
+
+.card-details ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.card-details ul li {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* For smaller screens, stack the photo and text */
+@media (max-width: 500px) {
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card-details {
+        text-align: center;
+    }
+}
+
+
+.book-session-button {
+  /* Positioning */
+  position: fixed; /* Fixes the button relative to the viewport */
+  bottom: 20px; /* Distance from the bottom of the page */
+  left: 20px; /* Distance from the left of the page */
+
+  /* Styling */
+  background-color: #1c3b1f9c; /* Button background color */
+  color: white; /* Text color */
+  padding: 15px 30px; /* Spacing inside the button */
+  text-decoration: none; /* Removes the underline from the link */
+  border-radius: 5px; /* Adds rounded corners */
+  font-weight: bold;
+  z-index: 1000; /* Ensures the button appears on top of other content */
+}
+
+/* Optional: Add a hover effect for better user experience */
+.book-session-button:hover {
+  background-color: #cedb10;
+}
+
+
+
+    /* .VIEW MY SERVICES */
+
+    {
+      /* Positioning */
+  position: fixed; /* Fixes the button relative to the viewport */
+  bottom: 20px; /* Distance from the bottom of the page */
+  left: 20px; /* Distance from the left of the page */
+
+  /* Styling */
+  background-color: #1c3b1f9c; /* Button background color */
+  color: white; /* Text color */
+  padding: 15px 30px; /* Spacing inside the button */
+  text-decoration: none; /* Removes the underline from the link */
+  border-radius: 5px; /* Adds rounded corners */
+  font-weight: bold;
+  z-index: 1000; /* Ensures the button appears on top of other content */
+}
+
+/* Optional: Add a hover effect for better user experience */
+.book-session-button:hover {
+  background-color: #cedb10;      
+    }

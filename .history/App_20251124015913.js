@@ -1,0 +1,1 @@
+const form = document.queryselector('contac'

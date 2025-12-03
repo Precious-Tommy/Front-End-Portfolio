@@ -1,0 +1,245 @@
+body {
+    margin: 0 ;
+    font-family: poppins, roboto;
+    color: #e4cda3;
+    background-color: #2A402C;
+    line-height: 1.6;
+    text-align: center;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    position: fixed;
+    top: 0%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2A402C;
+    padding: 10px 20px;
+    color: #fff;
+    z-index: 1000;
+}
+
+/* NAVIGATION LINKS */
+
+.navbar .logo {
+    font-size: 40px;
+    font-weight: bold;
+    cursor: default;
+}
+
+
+.navbar ul {
+    list-style: none;
+    margin: 20px;
+    font-weight: 500;
+    padding: 10px 20px;
+    display: flex;
+
+
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: #c4aa16;
+}
+
+
+.subject-header h1 {
+    position: fixed;
+    text-align: center;
+   
+}
+
+
+/* HERO SECTION */
+
+
+
+body {
+    margin: 180px auto;
+    padding: 60px auto 10px auto;
+    background-color: #2A402C;
+    font-weight: bolder;
+    color: #a6977b;
+    max-width: 700;
+    font-size: xx-large;
+    font-family: poppins, roboto;
+}
+
+
+/* The hero section box model */
+.hero-section {
+    gap: 30px;
+    padding: 70px 50px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    text-align: left;
+    margin: 40px 70px;
+}
+
+/* The inner box that contains the profile card and bio */
+.hero-content-box {
+    max-width: 300%;
+    width: 100%
+}
+
+/* The profile card box with two columns */
+.profile-card {
+    display: flex;
+    background-color: #a6977b;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+/* Profile image styling */
+
+    {
+    flex: 1;
+}
+
+.work-photo {
+    width: 450px;
+    height: auto;
+    margin-right: 60px;
+    display: block;
+    border-radius: 5px;
+}
+
+/* Details and brands styling */
+
+    {
+    flex: 2;
+}
+
+.card-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #0d0000;
+
+}
+
+.job-title-header {
+    margin: 10px 40px;
+    padding: 60px 60px;
+    font-size: 1.2em;
+    font-weight: bold;
+    line-height: 0.5;
+}
+
+
+
+/* Flex layout for the brands */
+.brands-flex {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+.brand-item {
+    font-weight: bold;
+}
+
+.separator {
+    font-weight: normal;
+}
+
+.brands-label {
+    display: flex;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #8c3b51;
+}
+
+
+
+
+
+
+/* The bio text below the profile card */
+.bio-text {
+    font-size: 1.4rem;
+    line-height: 1.5;
+    max-width: 700px;
+    margin: 30px auto;
+    color: #f1e3c8;
+    text-align: center;
+}
+
+
+/* BOOK A SESSION NOW */
+
+#book-session-button {
+
+    position: relative;
+    z-index: 9999;
+    padding: 10px 20px;
+    background-color: ##a6977b;
+    color: #8c3b51;
+    border: none;
+    cursor: pointer;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+
+/* ABOUT SECTION */
+
+.book-section {
+    padding: 70px, 40px;
+    text-align: center;
+    background-color: #2A402C;
+
+
+}
+
+.about-section h2 {
+
+    font-size: 36 px;
+    margin-bottom: 24px;
+
+}
+
+.about section p {
+    width: 600px;
+    margin: 0, 20px;
+    font-size: 34px;
+    color: #8c3b51;
+    line-height: 1.8;
+}
+
+
+/* PROJECT SECTION */
+
+
+.project-section {
+margin: 0 auto;
+padding:80px 20px;
+background-color: #c4aa16;
+text-align: center;
+display: block;
+
+
+
+
+}
+

@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    font-family: poppins, roboto;
+    color: #e4cda3;
+    background-color: #2A402C;
+    line-height: 1.6;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    position: fixed;
+    top: 0%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2A402C;
+    padding: 10px 20px;
+    color: #fff;
+    z-index: 1000;
+}
+
+/* NAVIGATION LINKS */
+
+.navbar .logo {
+    font-size: 40px;
+    font-weight: bold;
+    color: #aa8828;
+    text-decoration: none;
+    cursor: default;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 20px;
+    font-weight: 500;
+    padding: 10px 20px;
+    display: flex;
+
+
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: #c4aa16;
+    /* A gold color for the hover effect */
+}
+
+/* SUBJECT HEADER */
+
+.subject-header {
+    margin: 20px 20px;
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #2A402C;
+    font-weight: bolder;
+    color: #a6977b;
+    width: 100%;
+    font-size: xx-large;
+}
+
+
+/* HERO SECTION */
+
+/* Styling for the main container that holds the card */
+#hero-section {
+    /* Prevents the section from filling the whole screen on large monitors */
+    max-width: 800px; 
+    width: 90%;
+    /* Centers the entire hero section on the page horizontally */
+    margin: 40px auto; 
+}
+
+/* Styling for the profile card box itself */
+.profile-card {
+    display: flex;       /* Activates flexbox for side-by-side layout */
+    align-items: center; /* Centers the items vertically */
+    gap: 30px;           /* Adds space between the image and the text */
+
+    /* Box Model Styling */
+    padding: 30px;  
+    margin: 0;           
+    border: 10px solid #ddd;
+    border-radius: 10px;      
+ }
+
+/* Styling for the image */
+.work-photo {
+    flex: 0.5;           /* Takes up 1 part of the flexible space (roughly 1/3) */
+    max-width: 100%;   /* Ensures image is responsive and fits */
+    height: auto;      
+    border-radius: 5px; /* Optional: rounded corners for the photo */
+}
+
+/* Styling for the details area */
+.card-details {
+    flex: 0.5;           /* Takes up 2 parts of the flexible space (roughly 2/3) */
+}
+
+/* Styling for the job title */
+.card-details h3 {
+    font-size: 1.5em;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+/* Styling for the list of specialties */
+.card-details ul {
+    list-style-type: none; /* Removes default bullet points */
+    padding: 0;
+    margin: 0;
+}
+
+.card-details li {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 5px;
+    padding-left: 20px; /* Space for a custom bullet */
+    position: relative;
+}
+
+/* Optional: Add custom bullets to the list */
+.card-details li::before {
+    content: "•"; /* A custom bullet point */
+    color: #007bff; /* Color of the bullet point */
+    font-weight: bold; 
+    display: inline-block; 
+    width: 1em; /* Space for the bullet */
+    margin-left: -1em; /* Puts the bullet to the left of the text */
+}
+
+
+
+

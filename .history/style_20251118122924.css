@@ -1,0 +1,356 @@
+< !DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Precious Anietie Tommy - Portfolio</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet"><style>* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #e4cda3;
+    background-color: #2A402C;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2A402C;
+    padding: 20px 40px;
+    color: #fff;
+    z-index: 9999;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    cursor: default;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    font-weight: 500;
+}
+
+.navbar ul li a:hover {
+    color: #c4aa16;
+}
+
+/* MAIN HEADER */
+.subject-header {
+    margin-top: 120px;
+    padding: 40px 20px;
+    text-align: center;
+   
+}
+
+.subject-header p {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #e4cda3;
+    letter-spacing: 2px;
+}
+
+/* HERO SECTION */
+.hero-section {
+    margin: 50px 70px;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: center;
+    padding: 20px 40px;
+    margin: 20px 40pxs;
+    text-align: left;
+    flex-direction: row;
+    justify-content: center;
+    font-size: xx-large;
+
+
+}
+
+.hero-content-box {
+    max-width: 300%s;
+    width: 100%;
+}
+
+.profile-card {
+    display: flex;
+    background-color: #a6977b;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    overflow: hidden;
+    gap: 30px;
+    justify-content: center;
+}
+
+.work-photo {
+    width: 450px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px 0 0 8px;
+    margin-right: 60px;
+    border-radius: 5px;
+    display: block;
+}
+
+.card-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+    color: #0d0000;
+}
+
+.job-title {
+
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    line-height: 1.4;
+}
+
+.brands-flex {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.brand-item {
+    font-weight: bold;
+}
+
+.separator {
+    font-weight: normal;
+    color: #8c3b51;
+}
+
+.brands-label {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #8c3b51;
+    font-weight: bold;
+    
+}
+
+.bio-text {
+    font-size: 1.4rem;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto;
+    color: #f1e3c8;
+    text-align: center;
+   
+}
+
+/* BOOK A SESSION */
+.book-a-session {
+    padding: 60px 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.book-a-session-box {
+    text-align: center;
+    max-width: 100%;
+    width: 70%;
+}
+
+.button-link {
+    display: inline-block;
+    padding: 20px 40px;
+    background-color: #a6977b;
+    color: #8c3b51;
+    border: none;
+    cursor: pointer;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.button-link:hover {
+    background-color: #c4aa16;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* ABOUT SECTION */
+.about-section {
+    padding: 80px 40px;
+    background-color: #2e402a;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #e4cda3;
+}
+
+.about-section p,
+.about-section ul {
+    font-size: 1.1rem;
+    color: #f1e3c8;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.about-section ul {
+    list-style-position: inside;
+    margin-left: 20px;
+}
+
+/* PROJECT SECTION */
+.project-section {
+    padding: 80px 40px;
+    background-color: #2A402C;
+    text-align: center;
+}
+
+.project-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #e4cda3;
+}
+
+.project-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.project-card {
+    background-color: #a6977b;
+    padding: 30px;
+    border-radius: 8px;
+    width: 320px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    font-size: 1.5rem;
+    color: #8c3b51;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    font-size: 1rem;
+    color: #0d0000;
+    line-height: 1.6;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    padding: 80px 20px;
+    background-color: #2e402a;
+    text-align: center;
+
+}
+
+.contact-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #e4cda3;
+}
+
+.contact-section p {
+    font-size: 1.2rem;
+    color: #f1e3c8;
+    margin-bottom: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .navbar .logo {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .subject-header p {
+        font-size: 1.5rem;
+    }
+
+    .profile-card {
+        flex-direction: column;
+    }
+
+    .work-photo {
+        width: 100%;
+        border-radius: 8px 8px 0 0;
+    }
+
+    .card-details {
+        padding: 20px;
+    }
+
+    .job-title {
+        font-size: 40px;
+    }
+
+    .bio-text {
+        font-size: 1rem;
+        font-weight: bold;
+    }
+
+    .button-link {
+        font-size: 1.2rem;
+        padding: 15px 30px;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+}
+
+
+</style></head>
